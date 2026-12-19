@@ -50,8 +50,8 @@ This project combines frequency-domain preprocessing, synthetic minority oversam
 1. **Clone the repository and navigate into the directory:**
 
    ```bash
-   git clone https://github.com/dhruvmadhav/exoplanets.git
-   cd exoplanets
+   git clone https://github.com/dhruvmadhav/exoplanet-detection.git
+   cd exoplanet-detection
    ```
 2. **Install dependencies:**
 
